@@ -1,9 +1,9 @@
 // Site configuration: edit this file to make the theme yours.
 export const SITE_CONFIG = {
-  title: 'Chapter',
-  description: 'A three-column Astro theme for long-form technical posts and series.',
-  author: 'Your Name',
-  url: 'https://example.com',
+  title: 'Hazel的博客',
+  description: '记录生活和学习',
+  author: 'Hazel',
+  url: 'https://linnan524.github.io',
   /**
    * IANA time zone for post dates, e.g. 'America/New_York' or 'Asia/Taipei'. Leave undefined to use
    * the build machine's time zone. Set it if your local and deploy machines differ, so dates do not
