@@ -4,7 +4,7 @@
 import '@fontsource-variable/noto-sans-tc';
 import '@fontsource-variable/jetbrains-mono';
 import { DEFAULT_BLOG_IMAGE, SITE_TITLE, AUTHOR } from '../config/site';
-import { LOCALE } from '../config/ui';
+import { LOCALE, UI } from '../config/ui';
 
 export interface ArticleMeta {
   /** Title without the site suffix, used as the JSON-LD headline. */
@@ -82,7 +82,7 @@ const jsonLd = article && {
   )
 }
 
-<link rel="alternate" type="application/rss+xml" title="RSS Feed" href="/rss.xml" />
+<link rel="alternate" type="application/rss+xml" title={UI.rss} href="/rss.xml" />
 
 <!-- Canonical URL -->
 <link rel="canonical" href={canonicalURL} />

@@ -27,14 +27,14 @@ export const DEFAULT_AVATAR = IMAGES.defaultAvatar;
 
 // Author block. Leave a link empty ('') to hide it.
 export const AUTHOR = {
-  name: 'Your Name',
-  role: 'Software Engineer · Somewhere',
-  bio: 'Writing about the things I build and learn.',
+  name: 'Hazel',
+  role: '一名无助的学生',
+  bio: '记录生活和学习',
   avatar: IMAGES.defaultAvatar,
   links: {
-    github: 'https://github.com',
+    github: 'https://github.com/linnan524',
     x: '',
-    email: 'mailto:you@example.com',
+    email: 'linnan524@gmail.com',
     rss: '/rss.xml',
   },
 } as const;
@@ -58,21 +58,21 @@ export const FOOTER: {
 
 /**
  * Archive overview: posts grouped into themes for the yearly chart. Each theme matches one of
- * the five post categories, so every post lands in exactly the theme named after its category
+ * the post categories, so every post lands in exactly the theme named after its category
  * (posts outside these categories would be counted under "Other"; the tags test forbids them).
  * Order is also the chart's colour slot order (keep it; it is part of the colour-blind safety).
  */
 export const ARCHIVE_THEMES: readonly { name: string; tags?: readonly string[]; categories?: readonly string[] }[] = [
-  { name: 'Guides', categories: ['Guides'] },
-  { name: 'Writing', categories: ['Writing'] },
-  { name: 'Customization', categories: ['Customization'] },
+  { name: '随笔', categories: ['随笔'] },
+  { name: '学习记录', categories: ['学习记录'] },
+  { name: '指南', categories: ['指南'] },
 ];
 
 /** Tags treated as article series, in priority order. */
-export const SITE_SERIES: readonly string[] = ['Getting-Started'];
+export const SITE_SERIES: readonly string[] = [];
 
 /** Every tag a post may use. Add a tag here before using it in a post; a test enforces this. */
 export const ALLOWED_TAGS = {
-  tech: ['Astro', 'Markdown', 'CSS', 'TypeScript'],
-  topic: ['Getting-Started', 'Code-Blocks', 'Math', 'Images', 'Design-Tokens', 'CJK', 'i18n', 'Deployment', 'Drafts'],
+  tech: ['Agent'],
+  topic: ['Agent评测'],
 } as const;

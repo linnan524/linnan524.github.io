@@ -8,6 +8,7 @@
  * uses the regular text colour.
  */
 import { SITE_TITLE } from '../../config/site';
+import { UI } from '../../config/ui';
 
 interface BannerImage {
   src: string;
@@ -38,7 +39,7 @@ const hasArt = variants.length > 0;
       <div
         class:list={['art', `only-${v.theme}`]}
         role="img"
-        aria-label="Site banner illustration"
+        aria-label={UI.home.bannerAlt}
         style={`--art: url(${v.src}); --art-small: url(${v.srcSmall || v.src}); background-position: ${v.position ?? 'center'}`}
       />
     ))
@@ -52,7 +53,7 @@ const hasArt = variants.length > 0;
       (v) =>
         v.credit && (
           <a class:list={['credit', `only-${v.theme}`]} href={v.credit.url} target="_blank" rel="noopener">
-            Illust. {v.credit.text}
+            {UI.home.illustrationCredit(v.credit.text)}
           </a>
         )
     )

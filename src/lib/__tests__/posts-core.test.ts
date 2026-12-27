@@ -36,7 +36,7 @@ describe('toPost', () => {
     expect(p.categoryHref).toBe('/archive/category/Development/');
     expect(p.tags).toEqual(['X-Driven', 'Test']);
     expect(p.dateText).toBe('2025.08.07');
-    expect(p.longDate).toBe('August 7, 2025');
+    expect(p.longDate).toBe('2025年8月7日');
     expect(p.cover).toBeUndefined();
     expect(p.readingMinutes).toBeGreaterThanOrEqual(1);
   });
@@ -50,7 +50,7 @@ describe('dates', () => {
   it('formats in the given time zone', () => {
     const d = new Date('2025-11-01T00:30:00+08:00');
     expect(formatListDate(d, 'Asia/Taipei')).toBe('2025.11.01');
-    expect(formatLongDate(d, 'Asia/Taipei')).toBe('November 1, 2025');
+    expect(formatLongDate(d, 'Asia/Taipei')).toBe('2025年11月1日');
     expect(formatListDate(d, 'UTC')).toBe('2025.10.31');
   });
 });
