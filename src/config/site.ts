@@ -30,7 +30,7 @@ export const AUTHOR = {
   name: 'Hazel',
   role: '一名无助的学生',
   bio: '记录生活和学习',
-  avatar: IMAGES.defaultAvatar,
+  avatar: '/avatar.jpg',
   links: {
     github: 'https://github.com/linnan524',
     x: '',
@@ -74,5 +74,5 @@ export const SITE_SERIES: readonly string[] = [];
 /** Every tag a post may use. Add a tag here before using it in a post; a test enforces this. */
 export const ALLOWED_TAGS = {
   tech: ['Agent'],
-  topic: ['Agent评测'],
+  topic: ['Agent评测', '生活'],
 } as const;

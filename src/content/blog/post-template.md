@@ -1,10 +1,10 @@
 ---
 # 必填字段
-title: '文章标题'
-description: '一两句话的简介，显示在文章列表和分享卡片上。'
+title: '博客的开始'
+description: '开启第一篇，以下是博客的格式和细节记录。'
 pubDate: 'December 27 2026'
-category: '指南'                  # 只能填：随笔 / 学习记录 / 指南
-tags: ['Agent', 'Agent评测']      # 1~3 个，只能填：Agent / Agent评测
+category: '随笔'                  
+tags: ['生活']      
 
 # 可选字段（不需要就整行删掉）
 # updatedDate: 'December 28 2026'
